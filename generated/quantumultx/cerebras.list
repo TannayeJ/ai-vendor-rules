@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: Cerebras
-# Upstream: v2fly/domain-list-community@f68dab92e2ce656bbd81a4ae424de79b179f0f77
+# Upstream: v2fly/domain-list-community@a8727b99c31d7868243010ebdafb65fbfb6d19d6
 # Sources: cerebras
 # Policy: Cerebras
 HOST-SUFFIX,cerebras.ai,Cerebras
