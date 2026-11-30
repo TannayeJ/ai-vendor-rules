@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: All CN AI Services
-# Upstream: v2fly/domain-list-community@a8727b99c31d7868243010ebdafb65fbfb6d19d6
+# Upstream: v2fly/domain-list-community@cca061b259b3da310271813086ec11da7b38ef0d
 # Sources: category-ai-cn
 # Policy: AI-CN
 HOST,ai.zhaomi.cn,AI-CN
@@ -18,6 +18,9 @@ HOST-SUFFIX,building.fun,AI-CN
 HOST-SUFFIX,butterfly-static.cn,AI-CN
 HOST-SUFFIX,butterflyai.cn,AI-CN
 HOST-SUFFIX,chatglm.cn,AI-CN
+HOST-SUFFIX,chatterfly.cn,AI-CN
+HOST-SUFFIX,chatterfly.tencent.com,AI-CN
+HOST-SUFFIX,chatterflycdn.com,AI-CN
 HOST-SUFFIX,clawhub-mirror.com,AI-CN
 HOST-SUFFIX,codebuddy.cn,AI-CN
 HOST-SUFFIX,coze-dns-01.com,AI-CN
@@ -117,6 +120,7 @@ HOST-SUFFIX,trae.cn,AI-CN
 HOST-SUFFIX,trae.com.cn,AI-CN
 HOST-SUFFIX,trae.guru,AI-CN
 HOST-SUFFIX,workbuddy.cn,AI-CN
+HOST-SUFFIX,workbuddy.host,AI-CN
 HOST-SUFFIX,xiaoaiassist.com,AI-CN
 HOST-SUFFIX,xiaohuanxiong.com,AI-CN
 HOST-SUFFIX,xiaomimimo.com,AI-CN

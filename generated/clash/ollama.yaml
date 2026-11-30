@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: Ollama
-# Upstream: v2fly/domain-list-community@a8727b99c31d7868243010ebdafb65fbfb6d19d6
+# Upstream: v2fly/domain-list-community@cca061b259b3da310271813086ec11da7b38ef0d
 # Sources: catalog inline domains
 payload:
   - DOMAIN-SUFFIX,ollama.com

@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: All AI Services
-# Upstream: v2fly/domain-list-community@a8727b99c31d7868243010ebdafb65fbfb6d19d6
+# Upstream: v2fly/domain-list-community@cca061b259b3da310271813086ec11da7b38ef0d
 # Sources: category-ai-!cn, category-ai-cn, category-ai-ru
 payload:
   - DOMAIN,ai.google.dev
@@ -77,6 +77,9 @@ payload:
   - DOMAIN-SUFFIX,chatgpt.com
   - DOMAIN-SUFFIX,chatgpt.livekit.cloud
   - DOMAIN-SUFFIX,chatgpt.site
+  - DOMAIN-SUFFIX,chatterfly.cn
+  - DOMAIN-SUFFIX,chatterfly.tencent.com
+  - DOMAIN-SUFFIX,chatterflycdn.com
   - DOMAIN-SUFFIX,chutes.ai
   - DOMAIN-SUFFIX,cici.com
   - DOMAIN-SUFFIX,ciciai.com
@@ -341,6 +344,7 @@ payload:
   - DOMAIN-SUFFIX,windsurf.build
   - DOMAIN-SUFFIX,windsurf.com
   - DOMAIN-SUFFIX,workbuddy.cn
+  - DOMAIN-SUFFIX,workbuddy.host
   - DOMAIN-SUFFIX,x.ai
   - DOMAIN-SUFFIX,xiaoaiassist.com
   - DOMAIN-SUFFIX,xiaohuanxiong.com

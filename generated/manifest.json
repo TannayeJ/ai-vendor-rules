@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "upstream": "v2fly/domain-list-community",
-  "upstream_revision": "a8727b99c31d7868243010ebdafb65fbfb6d19d6",
+  "upstream_revision": "cca061b259b3da310271813086ec11da7b38ef0d",
   "vendor_count": 65,
   "aggregate_count": 3,
   "entries": [
@@ -579,7 +579,7 @@
       "id": "all-ai",
       "name": "All AI Services",
       "policy": "AI",
-      "rule_count": 358,
+      "rule_count": 362,
       "quantumultx_unsupported_regex": 0,
       "sources": [
         "category-ai-!cn",
@@ -601,7 +601,7 @@
       "id": "all-ai-cn",
       "name": "All CN AI Services",
       "policy": "AI-CN",
-      "rule_count": 129,
+      "rule_count": 133,
       "quantumultx_unsupported_regex": 0,
       "sources": [
         "category-ai-cn"

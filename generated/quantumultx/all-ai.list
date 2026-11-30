@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: All AI Services
-# Upstream: v2fly/domain-list-community@a8727b99c31d7868243010ebdafb65fbfb6d19d6
+# Upstream: v2fly/domain-list-community@cca061b259b3da310271813086ec11da7b38ef0d
 # Sources: category-ai-!cn, category-ai-cn, category-ai-ru
 # Policy: AI
 HOST,ai.google.dev,AI
@@ -77,6 +77,9 @@ HOST-SUFFIX,chatglm.cn,AI
 HOST-SUFFIX,chatgpt.com,AI
 HOST-SUFFIX,chatgpt.livekit.cloud,AI
 HOST-SUFFIX,chatgpt.site,AI
+HOST-SUFFIX,chatterfly.cn,AI
+HOST-SUFFIX,chatterfly.tencent.com,AI
+HOST-SUFFIX,chatterflycdn.com,AI
 HOST-SUFFIX,chutes.ai,AI
 HOST-SUFFIX,cici.com,AI
 HOST-SUFFIX,ciciai.com,AI
@@ -341,6 +344,7 @@ HOST-SUFFIX,typesafe.ai,AI
 HOST-SUFFIX,windsurf.build,AI
 HOST-SUFFIX,windsurf.com,AI
 HOST-SUFFIX,workbuddy.cn,AI
+HOST-SUFFIX,workbuddy.host,AI
 HOST-SUFFIX,x.ai,AI
 HOST-SUFFIX,xiaoaiassist.com,AI
 HOST-SUFFIX,xiaohuanxiong.com,AI
