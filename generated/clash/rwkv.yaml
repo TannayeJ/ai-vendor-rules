@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: RWKV
-# Upstream: v2fly/domain-list-community@cca061b259b3da310271813086ec11da7b38ef0d
+# Upstream: v2fly/domain-list-community@5e6ae993cf0ccdf1db43514d7feae56e75cb1542
 # Sources: catalog inline domains
 payload:
   - DOMAIN-SUFFIX,rwkv.cn

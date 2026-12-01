@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "upstream": "v2fly/domain-list-community",
-  "upstream_revision": "cca061b259b3da310271813086ec11da7b38ef0d",
+  "upstream_revision": "5e6ae993cf0ccdf1db43514d7feae56e75cb1542",
   "vendor_count": 65,
   "aggregate_count": 3,
   "entries": [
