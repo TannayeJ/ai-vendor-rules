@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: All Non-CN AI Services
-# Upstream: v2fly/domain-list-community@5e6ae993cf0ccdf1db43514d7feae56e75cb1542
+# Upstream: v2fly/domain-list-community@f3813aaebe12433cbbe0489cdc0fdec72e677aa7
 # Sources: category-ai-!cn
 # Policy: AI
 HOST,ai.google.dev,AI
@@ -37,9 +37,11 @@ HOST,production-openaicom-storage.azureedge.net,AI
 HOST,servd-anthropic-website.b-cdn.net,AI
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,AI
 HOST-SUFFIX,agentclientprotocol.com,AI
+HOST-SUFFIX,ai.meta.com,AI
 HOST-SUFFIX,ai.studio,AI
 HOST-SUFFIX,aicode.googleapis.com,AI
 HOST-SUFFIX,aida.googleapis.com,AI
+HOST-SUFFIX,aidemos.meta.com,AI
 HOST-SUFFIX,aisandbox-pa.googleapis.com,AI
 HOST-SUFFIX,aistudio.google.com,AI
 HOST-SUFFIX,ant.dev,AI
@@ -152,6 +154,7 @@ HOST-SUFFIX,labs.google.com,AI
 HOST-SUFFIX,labstailwind.pa.googleapis.com,AI
 HOST-SUFFIX,langchain.com,AI
 HOST-SUFFIX,liveperson.net,AI
+HOST-SUFFIX,llama.com,AI
 HOST-SUFFIX,lmstudio.ai,AI
 HOST-SUFFIX,lovart.ai,AI
 HOST-SUFFIX,lpsnmedia.net,AI
@@ -212,6 +215,7 @@ HOST-SUFFIX,trae.ai,AI
 HOST-SUFFIX,tripo3d.ai,AI
 HOST-SUFFIX,turn.livekit.cloud,AI
 HOST-SUFFIX,typesafe.ai,AI
+HOST-SUFFIX,vibes.ai,AI
 HOST-SUFFIX,windsurf.build,AI
 HOST-SUFFIX,windsurf.com,AI
 HOST-SUFFIX,x.ai,AI
