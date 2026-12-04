@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: Runway
-# Upstream: v2fly/domain-list-community@f3813aaebe12433cbbe0489cdc0fdec72e677aa7
+# Upstream: v2fly/domain-list-community@dbc72aba07463d0fa61f5767079969983d7cd80f
 # Sources: catalog inline domains
 # Policy: Runway
 HOST-SUFFIX,runwayml.com,Runway
