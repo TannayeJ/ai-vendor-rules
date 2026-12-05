@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: All Non-CN AI Services
-# Upstream: v2fly/domain-list-community@dbc72aba07463d0fa61f5767079969983d7cd80f
+# Upstream: v2fly/domain-list-community@3b638b55da25c985a89e9e00fe124030dea87eab
 # Sources: category-ai-!cn
 payload:
   - DOMAIN,ai.google.dev
@@ -188,6 +188,7 @@ payload:
   - DOMAIN-SUFFIX,openai.com
   - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
   - DOMAIN-SUFFIX,openai.org
+  - DOMAIN-SUFFIX,openaimerge.com
   - DOMAIN-SUFFIX,openart.ai
   - DOMAIN-SUFFIX,openclaw.ai
   - DOMAIN-SUFFIX,opencode.ai
@@ -203,6 +204,7 @@ payload:
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
   - DOMAIN-SUFFIX,qoder.com
   - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+  - DOMAIN-SUFFIX,searchgpt.com
   - DOMAIN-SUFFIX,sider.ai
   - DOMAIN-SUFFIX,sora.com
   - DOMAIN-SUFFIX,spicywriter.com

@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: AISpeech / DUI
-# Upstream: v2fly/domain-list-community@dbc72aba07463d0fa61f5767079969983d7cd80f
+# Upstream: v2fly/domain-list-community@3b638b55da25c985a89e9e00fe124030dea87eab
 # Sources: catalog inline domains
 payload:
   - DOMAIN-SUFFIX,aispeech.com

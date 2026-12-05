@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: All Non-CN AI Services
-# Upstream: v2fly/domain-list-community@dbc72aba07463d0fa61f5767079969983d7cd80f
+# Upstream: v2fly/domain-list-community@3b638b55da25c985a89e9e00fe124030dea87eab
 # Sources: category-ai-!cn
 # Policy: AI
 HOST,ai.google.dev,AI
@@ -188,6 +188,7 @@ HOST-SUFFIX,opal.google.com,AI
 HOST-SUFFIX,openai.com,AI
 HOST-SUFFIX,openai.com.cdn.cloudflare.net,AI
 HOST-SUFFIX,openai.org,AI
+HOST-SUFFIX,openaimerge.com,AI
 HOST-SUFFIX,openart.ai,AI
 HOST-SUFFIX,openclaw.ai,AI
 HOST-SUFFIX,opencode.ai,AI
@@ -203,6 +204,7 @@ HOST-SUFFIX,pplx.ai,AI
 HOST-SUFFIX,proactivebackend-pa.googleapis.com,AI
 HOST-SUFFIX,qoder.com,AI
 HOST-SUFFIX,robinfrontend-pa.googleapis.com,AI
+HOST-SUFFIX,searchgpt.com,AI
 HOST-SUFFIX,sider.ai,AI
 HOST-SUFFIX,sora.com,AI
 HOST-SUFFIX,spicywriter.com,AI

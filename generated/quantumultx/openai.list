@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: OpenAI / ChatGPT / Sora
-# Upstream: v2fly/domain-list-community@dbc72aba07463d0fa61f5767079969983d7cd80f
+# Upstream: v2fly/domain-list-community@3b638b55da25c985a89e9e00fe124030dea87eab
 # Sources: openai
 # Policy: OpenAI
 HOST,openaiapi-site.azureedge.net,OpenAI
@@ -21,6 +21,8 @@ HOST-SUFFIX,oaiusercontent.com,OpenAI
 HOST-SUFFIX,openai.com,OpenAI
 HOST-SUFFIX,openai.com.cdn.cloudflare.net,OpenAI
 HOST-SUFFIX,openai.org,OpenAI
+HOST-SUFFIX,openaimerge.com,OpenAI
+HOST-SUFFIX,searchgpt.com,OpenAI
 HOST-SUFFIX,sora.com,OpenAI
 HOST-SUFFIX,turn.livekit.cloud,OpenAI
 HOST-WILDCARD,chatgpt-async-webps-prod-*-*.webpubsub.azure.com,OpenAI
