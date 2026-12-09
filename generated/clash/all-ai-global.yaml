@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: All Non-CN AI Services
-# Upstream: v2fly/domain-list-community@9841dd80a8f23c0281e7c8f1d568037694b3b40c
+# Upstream: v2fly/domain-list-community@117f1c1d51b2cabce0a7e9bb6ce4e4861e222550
 # Sources: category-ai-!cn
 payload:
   - DOMAIN,ai.google.dev
@@ -203,6 +203,8 @@ payload:
   - DOMAIN-SUFFIX,pplx.ai
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
   - DOMAIN-SUFFIX,qoder.com
+  - DOMAIN-SUFFIX,qwen.ai
+  - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
   - DOMAIN-SUFFIX,searchgpt.com
   - DOMAIN-SUFFIX,sider.ai
