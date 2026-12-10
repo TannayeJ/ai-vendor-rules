@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: ComfyUI
-# Upstream: v2fly/domain-list-community@117f1c1d51b2cabce0a7e9bb6ce4e4861e222550
+# Upstream: v2fly/domain-list-community@af726614e140010acaafbc8f2c26899ba048de1e
 # Sources: comfy
 payload:
   - DOMAIN-SUFFIX,comfy.org
