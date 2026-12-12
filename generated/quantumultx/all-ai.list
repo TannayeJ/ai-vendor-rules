@@ -1,14 +1,19 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: All AI Services
-# Upstream: v2fly/domain-list-community@af726614e140010acaafbc8f2c26899ba048de1e
+# Upstream: v2fly/domain-list-community@51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c
 # Sources: category-ai-!cn, category-ai-cn, category-ai-ru
 # Policy: AI
 HOST,ai.google.dev,AI
 HOST,ai.zhaomi.cn,AI
+HOST,aicode.clients.google.com,AI
+HOST,aicode.clients6.google.com,AI
+HOST,alkalicore-pa.clients.google.com,AI
 HOST,alkalicore-pa.clients6.google.com,AI
+HOST,alkalimakersuite-pa.clients.google.com,AI
 HOST,alkalimakersuite-pa.clients6.google.com,AI
 HOST,antigravity-pa.googleapis.com,AI
 HOST,antigravity.googleapis.com,AI
+HOST,antigravity.static.usercontent.goog,AI
 HOST,appsgenaiserver-pa.clients.google.com,AI
 HOST,appsgenaiserver-pa.clients6.google.com,AI
 HOST,appsgenaiserver-pa.googleapis.com,AI
@@ -37,6 +42,7 @@ HOST,pplx-res.cloudinary.com,AI
 HOST,production-copilot-host-westus.webpubsub.azure.com,AI
 HOST,production-openaicom-storage.azureedge.net,AI
 HOST,servd-anthropic-website.b-cdn.net,AI
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,AI
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,AI
 HOST-SUFFIX,agentclientprotocol.com,AI
 HOST-SUFFIX,ai-indeed.com,AI
@@ -59,6 +65,7 @@ HOST-SUFFIX,anthropic.com,AI
 HOST-SUFFIX,anthropic.team,AI
 HOST-SUFFIX,antigravity-unleash.goog,AI
 HOST-SUFFIX,antigravity.google,AI
+HOST-SUFFIX,antigravity.google.com,AI
 HOST-SUFFIX,antspace.dev,AI
 HOST-SUFFIX,anythingllm.com,AI
 HOST-SUFFIX,aorizon.cn,AI
@@ -308,6 +315,7 @@ HOST-SUFFIX,qianwen.com,AI
 HOST-SUFFIX,qianwenai.com,AI
 HOST-SUFFIX,qoder.com,AI
 HOST-SUFFIX,qwen.ai,AI
+HOST-SUFFIX,qwen.com,AI
 HOST-SUFFIX,qwenlm.ai,AI
 HOST-SUFFIX,robinfrontend-pa.googleapis.com,AI
 HOST-SUFFIX,robotext.io,AI
