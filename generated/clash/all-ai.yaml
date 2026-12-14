@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: All AI Services
-# Upstream: v2fly/domain-list-community@51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c
+# Upstream: v2fly/domain-list-community@de0da556efcedcde5a4f8e8499207418de689981
 # Sources: category-ai-!cn, category-ai-cn, category-ai-ru
 payload:
   - DOMAIN,ai.google.dev
@@ -187,6 +187,7 @@ payload:
   - DOMAIN-SUFFIX,faxingbao.com
   - DOMAIN-SUFFIX,flow.google
   - DOMAIN-SUFFIX,flow.google.com
+  - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,gateway.ai.cloudflare.com
   - DOMAIN-SUFFIX,geller-pa.googleapis.com
   - DOMAIN-SUFFIX,gemini.google
@@ -228,6 +229,7 @@ payload:
   - DOMAIN-SUFFIX,kiro.dev
   - DOMAIN-SUFFIX,kling-ai.com
   - DOMAIN-SUFFIX,klingai.com
+  - DOMAIN-SUFFIX,kvantora.ai
   - DOMAIN-SUFFIX,labs.google
   - DOMAIN-SUFFIX,labs.google.com
   - DOMAIN-SUFFIX,labstailwind.pa.googleapis.com

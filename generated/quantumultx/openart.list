@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: OpenArt
-# Upstream: v2fly/domain-list-community@51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c
+# Upstream: v2fly/domain-list-community@de0da556efcedcde5a4f8e8499207418de689981
 # Sources: catalog inline domains
 # Policy: OpenArt
 HOST-SUFFIX,openart.ai,OpenArt

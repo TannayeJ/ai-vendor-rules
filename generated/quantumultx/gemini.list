@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: Google Gemini / DeepMind / NotebookLM
-# Upstream: v2fly/domain-list-community@51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c
+# Upstream: v2fly/domain-list-community@de0da556efcedcde5a4f8e8499207418de689981
 # Sources: google-deepmind
 # Policy: Gemini
 HOST,ai.google.dev,Gemini
@@ -38,6 +38,7 @@ HOST-SUFFIX,deepmind.com,Gemini
 HOST-SUFFIX,deepmind.google,Gemini
 HOST-SUFFIX,flow.google,Gemini
 HOST-SUFFIX,flow.google.com,Gemini
+HOST-SUFFIX,g.ai,Gemini
 HOST-SUFFIX,geller-pa.googleapis.com,Gemini
 HOST-SUFFIX,gemini.google,Gemini
 HOST-SUFFIX,gemini.google.com,Gemini
