@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: Anthropic / Claude
-# Upstream: v2fly/domain-list-community@de0da556efcedcde5a4f8e8499207418de689981
+# Upstream: v2fly/domain-list-community@ed62611d7bee44136a630e233c29e4cd07cf155c
 # Sources: anthropic
 # Policy: Claude
 HOST,http-intake.logs.us5.datadoghq.com,Claude
