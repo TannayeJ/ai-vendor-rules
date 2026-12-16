@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: All CN AI Services
-# Upstream: v2fly/domain-list-community@ed62611d7bee44136a630e233c29e4cd07cf155c
+# Upstream: v2fly/domain-list-community@345470dac5b0f053cfa7733a93a8fc5858baed67
 # Sources: category-ai-cn
 payload:
   - DOMAIN,ai.zhaomi.cn
@@ -11,6 +11,7 @@ payload:
   - DOMAIN-SUFFIX,antaq.com
   - DOMAIN-SUFFIX,aorizon.cn
   - DOMAIN-SUFFIX,api-building.fun
+  - DOMAIN-SUFFIX,appmiaoda.com
   - DOMAIN-SUFFIX,askdiandian.com
   - DOMAIN-SUFFIX,baichuan-ai.com
   - DOMAIN-SUFFIX,bigmodel.cn
@@ -109,6 +110,7 @@ payload:
   - DOMAIN-SUFFIX,shunjing.xin
   - DOMAIN-SUFFIX,skillhub.cn
   - DOMAIN-SUFFIX,sleeplesshorizon.cn
+  - DOMAIN-SUFFIX,tabbit.com
   - DOMAIN-SUFFIX,tapnow.top
   - DOMAIN-SUFFIX,tcwqqdy.guru
   - DOMAIN-SUFFIX,tiangong.cn
