@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: All AI Services
-# Upstream: v2fly/domain-list-community@a66d7331c93a0268eb9517b57ca288d1e05f9722
+# Upstream: v2fly/domain-list-community@eed93f0164d3309ec4e987dbac484223820e1b14
 # Sources: category-ai-!cn, category-ai-cn, category-ai-ru
 # Policy: AI
 HOST,ai.google.dev,AI
@@ -77,6 +77,7 @@ HOST-SUFFIX,askdiandian.com,AI
 HOST-SUFFIX,baichuan-ai.com,AI
 HOST-SUFFIX,bard.google.com,AI
 HOST-SUFFIX,bigmodel.cn,AI
+HOST-SUFFIX,bolt.new,AI
 HOST-SUFFIX,building.fun,AI
 HOST-SUFFIX,butterfly-static.cn,AI
 HOST-SUFFIX,butterflyai.cn,AI
@@ -242,6 +243,9 @@ HOST-SUFFIX,linka2a.net,AI
 HOST-SUFFIX,liveperson.net,AI
 HOST-SUFFIX,llama.com,AI
 HOST-SUFFIX,lmstudio.ai,AI
+HOST-SUFFIX,lovable.app,AI
+HOST-SUFFIX,lovable.dev,AI
+HOST-SUFFIX,lovableproject.com,AI
 HOST-SUFFIX,lovart.ai,AI
 HOST-SUFFIX,lpsnmedia.net,AI
 HOST-SUFFIX,magnific.com,AI
@@ -341,6 +345,8 @@ HOST-SUFFIX,sleeplesshorizon.cn,AI
 HOST-SUFFIX,sora.com,AI
 HOST-SUFFIX,spicywriter.com,AI
 HOST-SUFFIX,stitch.withgoogle.com,AI
+HOST-SUFFIX,suno.ai,AI
+HOST-SUFFIX,suno.com,AI
 HOST-SUFFIX,syntx.ai,AI
 HOST-SUFFIX,tabbit.ai,AI
 HOST-SUFFIX,tabbit.com,AI
@@ -361,6 +367,8 @@ HOST-SUFFIX,tripo3d.ai,AI
 HOST-SUFFIX,turn.livekit.cloud,AI
 HOST-SUFFIX,typesafe.ai,AI
 HOST-SUFFIX,undetectable.ai,AI
+HOST-SUFFIX,v0.app,AI
+HOST-SUFFIX,v0.dev,AI
 HOST-SUFFIX,vibes.ai,AI
 HOST-SUFFIX,windsurf.build,AI
 HOST-SUFFIX,windsurf.com,AI
