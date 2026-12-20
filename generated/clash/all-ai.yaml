@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: All AI Services
-# Upstream: v2fly/domain-list-community@eed93f0164d3309ec4e987dbac484223820e1b14
+# Upstream: v2fly/domain-list-community@99cde8bde28579f70aeeadbaa338e7e85a2f3b40
 # Sources: category-ai-!cn, category-ai-cn, category-ai-ru
 payload:
   - DOMAIN,ai.google.dev
@@ -216,6 +216,7 @@ payload:
   - DOMAIN-SUFFIX,hf.co
   - DOMAIN-SUFFIX,hf.space
   - DOMAIN-SUFFIX,hi-butterfly.cn
+  - DOMAIN-SUFFIX,hivoice.cn
   - DOMAIN-SUFFIX,host.livekit.cloud
   - DOMAIN-SUFFIX,huggingface.co
   - DOMAIN-SUFFIX,hunyuan.tencent.com
@@ -230,6 +231,7 @@ payload:
   - DOMAIN-SUFFIX,kimi.com
   - DOMAIN-SUFFIX,kiro.dev
   - DOMAIN-SUFFIX,kling-ai.com
+  - DOMAIN-SUFFIX,kling.ai
   - DOMAIN-SUFFIX,klingai.com
   - DOMAIN-SUFFIX,kvantora.ai
   - DOMAIN-SUFFIX,labs.google
@@ -256,6 +258,7 @@ payload:
   - DOMAIN-SUFFIX,marscode.cn
   - DOMAIN-SUFFIX,marscode.com
   - DOMAIN-SUFFIX,marscode.com.cn
+  - DOMAIN-SUFFIX,marvis.qq.com
   - DOMAIN-SUFFIX,mcbaas.work
   - DOMAIN-SUFFIX,mcdemo.show
   - DOMAIN-SUFFIX,mchost.guru
@@ -270,6 +273,8 @@ payload:
   - DOMAIN-SUFFIX,miaoda.cn
   - DOMAIN-SUFFIX,miaoyanai.com
   - DOMAIN-SUFFIX,midjourney.com
+  - DOMAIN-SUFFIX,mimo.mi.com
+  - DOMAIN-SUFFIX,mimo.xiaomi.com
   - DOMAIN-SUFFIX,minimax.io
   - DOMAIN-SUFFIX,minimaxi.com
   - DOMAIN-SUFFIX,mistral.ai
@@ -344,6 +349,7 @@ payload:
   - DOMAIN-SUFFIX,sleeplesshorizon.cn
   - DOMAIN-SUFFIX,sora.com
   - DOMAIN-SUFFIX,spicywriter.com
+  - DOMAIN-SUFFIX,stepfun.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN-SUFFIX,suno.ai
   - DOMAIN-SUFFIX,suno.com
@@ -367,9 +373,11 @@ payload:
   - DOMAIN-SUFFIX,turn.livekit.cloud
   - DOMAIN-SUFFIX,typesafe.ai
   - DOMAIN-SUFFIX,undetectable.ai
+  - DOMAIN-SUFFIX,unisound.com
   - DOMAIN-SUFFIX,v0.app
   - DOMAIN-SUFFIX,v0.dev
   - DOMAIN-SUFFIX,vibes.ai
+  - DOMAIN-SUFFIX,wenxin.baidu.com
   - DOMAIN-SUFFIX,windsurf.build
   - DOMAIN-SUFFIX,windsurf.com
   - DOMAIN-SUFFIX,workbuddy.cn
@@ -381,13 +389,13 @@ payload:
   - DOMAIN-SUFFIX,xiezuocat.com
   - DOMAIN-SUFFIX,xinghuo.xfyun.cn
   - DOMAIN-SUFFIX,xingyeai.com
-  - DOMAIN-SUFFIX,yiyan.baidu.com
   - DOMAIN-SUFFIX,yoma.cn
   - DOMAIN-SUFFIX,youmind.ai
   - DOMAIN-SUFFIX,youmind.com
   - DOMAIN-SUFFIX,youmind.site
   - DOMAIN-SUFFIX,yuanbao.tencent.com
   - DOMAIN-SUFFIX,yuanqi.tencent.com
+  - DOMAIN-SUFFIX,yunzhisheng.cn
   - DOMAIN-SUFFIX,yzsgo.com
   - DOMAIN-SUFFIX,z.ai
   - DOMAIN-SUFFIX,zhiexa.com

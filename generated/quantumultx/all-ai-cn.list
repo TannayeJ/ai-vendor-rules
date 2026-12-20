@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: All CN AI Services
-# Upstream: v2fly/domain-list-community@eed93f0164d3309ec4e987dbac484223820e1b14
+# Upstream: v2fly/domain-list-community@99cde8bde28579f70aeeadbaa338e7e85a2f3b40
 # Sources: category-ai-cn
 # Policy: AI-CN
 HOST,ai.zhaomi.cn,AI-CN
@@ -60,6 +60,7 @@ HOST-SUFFIX,hailuoai.com,AI-CN
 HOST-SUFFIX,happyhorse.cn,AI-CN
 HOST-SUFFIX,happyshrimp.cn,AI-CN
 HOST-SUFFIX,hi-butterfly.cn,AI-CN
+HOST-SUFFIX,hivoice.cn,AI-CN
 HOST-SUFFIX,hunyuan.tencent.com,AI-CN
 HOST-SUFFIX,instreet.com,AI-CN
 HOST-SUFFIX,kakaxing.com,AI-CN
@@ -74,6 +75,7 @@ HOST-SUFFIX,linka2a.net,AI-CN
 HOST-SUFFIX,maoxiangai.com,AI-CN
 HOST-SUFFIX,marscode.cn,AI-CN
 HOST-SUFFIX,marscode.com.cn,AI-CN
+HOST-SUFFIX,marvis.qq.com,AI-CN
 HOST-SUFFIX,mcbaas.work,AI-CN
 HOST-SUFFIX,mcdemo.show,AI-CN
 HOST-SUFFIX,mchost.guru,AI-CN
@@ -84,6 +86,8 @@ HOST-SUFFIX,metaso.cn,AI-CN
 HOST-SUFFIX,miaibox.com,AI-CN
 HOST-SUFFIX,miaoda.cn,AI-CN
 HOST-SUFFIX,miaoyanai.com,AI-CN
+HOST-SUFFIX,mimo.mi.com,AI-CN
+HOST-SUFFIX,mimo.xiaomi.com,AI-CN
 HOST-SUFFIX,minimaxi.com,AI-CN
 HOST-SUFFIX,moonshot.cn,AI-CN
 HOST-SUFFIX,myparallelstory.com,AI-CN
@@ -110,6 +114,7 @@ HOST-SUFFIX,sensetime.com,AI-CN
 HOST-SUFFIX,shunjing.xin,AI-CN
 HOST-SUFFIX,skillhub.cn,AI-CN
 HOST-SUFFIX,sleeplesshorizon.cn,AI-CN
+HOST-SUFFIX,stepfun.com,AI-CN
 HOST-SUFFIX,tabbit.com,AI-CN
 HOST-SUFFIX,tapnow.top,AI-CN
 HOST-SUFFIX,tcwqqdy.guru,AI-CN
@@ -119,6 +124,8 @@ HOST-SUFFIX,tongyi.com,AI-CN
 HOST-SUFFIX,trae.cn,AI-CN
 HOST-SUFFIX,trae.com.cn,AI-CN
 HOST-SUFFIX,trae.guru,AI-CN
+HOST-SUFFIX,unisound.com,AI-CN
+HOST-SUFFIX,wenxin.baidu.com,AI-CN
 HOST-SUFFIX,workbuddy.cn,AI-CN
 HOST-SUFFIX,workbuddy.host,AI-CN
 HOST-SUFFIX,xiaoaiassist.com,AI-CN
@@ -127,10 +134,10 @@ HOST-SUFFIX,xiaomimimo.com,AI-CN
 HOST-SUFFIX,xiezuocat.com,AI-CN
 HOST-SUFFIX,xinghuo.xfyun.cn,AI-CN
 HOST-SUFFIX,xingyeai.com,AI-CN
-HOST-SUFFIX,yiyan.baidu.com,AI-CN
 HOST-SUFFIX,yoma.cn,AI-CN
 HOST-SUFFIX,yuanbao.tencent.com,AI-CN
 HOST-SUFFIX,yuanqi.tencent.com,AI-CN
+HOST-SUFFIX,yunzhisheng.cn,AI-CN
 HOST-SUFFIX,yzsgo.com,AI-CN
 HOST-SUFFIX,z.ai,AI-CN
 HOST-SUFFIX,zhiexa.com,AI-CN

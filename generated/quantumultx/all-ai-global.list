@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: All Non-CN AI Services
-# Upstream: v2fly/domain-list-community@eed93f0164d3309ec4e987dbac484223820e1b14
+# Upstream: v2fly/domain-list-community@99cde8bde28579f70aeeadbaa338e7e85a2f3b40
 # Sources: category-ai-!cn
 # Policy: AI
 HOST,ai.google.dev,AI
@@ -158,6 +158,7 @@ HOST-SUFFIX,jules.google,AI
 HOST-SUFFIX,jules.google.com,AI
 HOST-SUFFIX,kimi.ai,AI
 HOST-SUFFIX,kiro.dev,AI
+HOST-SUFFIX,kling.ai,AI
 HOST-SUFFIX,labs.google,AI
 HOST-SUFFIX,labs.google.com,AI
 HOST-SUFFIX,labstailwind.pa.googleapis.com,AI

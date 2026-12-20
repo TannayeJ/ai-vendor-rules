@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: All AI Services
-# Upstream: v2fly/domain-list-community@eed93f0164d3309ec4e987dbac484223820e1b14
+# Upstream: v2fly/domain-list-community@99cde8bde28579f70aeeadbaa338e7e85a2f3b40
 # Sources: category-ai-!cn, category-ai-cn, category-ai-ru
 # Policy: AI
 HOST,ai.google.dev,AI
@@ -216,6 +216,7 @@ HOST-SUFFIX,happyshrimp.cn,AI
 HOST-SUFFIX,hf.co,AI
 HOST-SUFFIX,hf.space,AI
 HOST-SUFFIX,hi-butterfly.cn,AI
+HOST-SUFFIX,hivoice.cn,AI
 HOST-SUFFIX,host.livekit.cloud,AI
 HOST-SUFFIX,huggingface.co,AI
 HOST-SUFFIX,hunyuan.tencent.com,AI
@@ -230,6 +231,7 @@ HOST-SUFFIX,kimi.ai,AI
 HOST-SUFFIX,kimi.com,AI
 HOST-SUFFIX,kiro.dev,AI
 HOST-SUFFIX,kling-ai.com,AI
+HOST-SUFFIX,kling.ai,AI
 HOST-SUFFIX,klingai.com,AI
 HOST-SUFFIX,kvantora.ai,AI
 HOST-SUFFIX,labs.google,AI
@@ -256,6 +258,7 @@ HOST-SUFFIX,maoxiangai.com,AI
 HOST-SUFFIX,marscode.cn,AI
 HOST-SUFFIX,marscode.com,AI
 HOST-SUFFIX,marscode.com.cn,AI
+HOST-SUFFIX,marvis.qq.com,AI
 HOST-SUFFIX,mcbaas.work,AI
 HOST-SUFFIX,mcdemo.show,AI
 HOST-SUFFIX,mchost.guru,AI
@@ -270,6 +273,8 @@ HOST-SUFFIX,miaibox.com,AI
 HOST-SUFFIX,miaoda.cn,AI
 HOST-SUFFIX,miaoyanai.com,AI
 HOST-SUFFIX,midjourney.com,AI
+HOST-SUFFIX,mimo.mi.com,AI
+HOST-SUFFIX,mimo.xiaomi.com,AI
 HOST-SUFFIX,minimax.io,AI
 HOST-SUFFIX,minimaxi.com,AI
 HOST-SUFFIX,mistral.ai,AI
@@ -344,6 +349,7 @@ HOST-SUFFIX,skillhub.cn,AI
 HOST-SUFFIX,sleeplesshorizon.cn,AI
 HOST-SUFFIX,sora.com,AI
 HOST-SUFFIX,spicywriter.com,AI
+HOST-SUFFIX,stepfun.com,AI
 HOST-SUFFIX,stitch.withgoogle.com,AI
 HOST-SUFFIX,suno.ai,AI
 HOST-SUFFIX,suno.com,AI
@@ -367,9 +373,11 @@ HOST-SUFFIX,tripo3d.ai,AI
 HOST-SUFFIX,turn.livekit.cloud,AI
 HOST-SUFFIX,typesafe.ai,AI
 HOST-SUFFIX,undetectable.ai,AI
+HOST-SUFFIX,unisound.com,AI
 HOST-SUFFIX,v0.app,AI
 HOST-SUFFIX,v0.dev,AI
 HOST-SUFFIX,vibes.ai,AI
+HOST-SUFFIX,wenxin.baidu.com,AI
 HOST-SUFFIX,windsurf.build,AI
 HOST-SUFFIX,windsurf.com,AI
 HOST-SUFFIX,workbuddy.cn,AI
@@ -381,13 +389,13 @@ HOST-SUFFIX,xiaomimimo.com,AI
 HOST-SUFFIX,xiezuocat.com,AI
 HOST-SUFFIX,xinghuo.xfyun.cn,AI
 HOST-SUFFIX,xingyeai.com,AI
-HOST-SUFFIX,yiyan.baidu.com,AI
 HOST-SUFFIX,yoma.cn,AI
 HOST-SUFFIX,youmind.ai,AI
 HOST-SUFFIX,youmind.com,AI
 HOST-SUFFIX,youmind.site,AI
 HOST-SUFFIX,yuanbao.tencent.com,AI
 HOST-SUFFIX,yuanqi.tencent.com,AI
+HOST-SUFFIX,yunzhisheng.cn,AI
 HOST-SUFFIX,yzsgo.com,AI
 HOST-SUFFIX,z.ai,AI
 HOST-SUFFIX,zhiexa.com,AI

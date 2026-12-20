@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: DeepSeek
-# Upstream: v2fly/domain-list-community@eed93f0164d3309ec4e987dbac484223820e1b14
+# Upstream: v2fly/domain-list-community@99cde8bde28579f70aeeadbaa338e7e85a2f3b40
 # Sources: deepseek
 payload:
   - DOMAIN-SUFFIX,deepseek.com
