@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "upstream": "v2fly/domain-list-community",
-  "upstream_revision": "2bf8665122405d576138a21d3c7d98858850b3ef",
+  "upstream_revision": "2c22408bf551d648cad456c14499ca7a508e8952",
   "vendor_count": 65,
   "aggregate_count": 3,
   "entries": [
@@ -39,7 +39,7 @@
       "id": "gemini",
       "name": "Google Gemini / DeepMind / NotebookLM",
       "policy": "Gemini",
-      "rule_count": 58,
+      "rule_count": 61,
       "quantumultx_unsupported_regex": 0,
       "sources": [
         "google-deepmind"
@@ -579,7 +579,7 @@
       "id": "all-ai",
       "name": "All AI Services",
       "policy": "AI",
-      "rule_count": 399,
+      "rule_count": 402,
       "quantumultx_unsupported_regex": 0,
       "sources": [
         "category-ai-!cn",
@@ -591,7 +591,7 @@
       "id": "all-ai-global",
       "name": "All Non-CN AI Services",
       "policy": "AI",
-      "rule_count": 245,
+      "rule_count": 248,
       "quantumultx_unsupported_regex": 0,
       "sources": [
         "category-ai-!cn"

@@ -1,16 +1,20 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: All AI Services
-# Upstream: v2fly/domain-list-community@2bf8665122405d576138a21d3c7d98858850b3ef
+# Upstream: v2fly/domain-list-community@2c22408bf551d648cad456c14499ca7a508e8952
 # Sources: category-ai-!cn, category-ai-cn, category-ai-ru
 payload:
-  - DOMAIN,ai.google.dev
   - DOMAIN,ai.zhaomi.cn
   - DOMAIN,aicode.clients.google.com
   - DOMAIN,aicode.clients6.google.com
+  - DOMAIN,aicode.googleapis.com
+  - DOMAIN,aida.googleapis.com
+  - DOMAIN,aisandbox-pa.googleapis.com
   - DOMAIN,alkalicore-pa.clients.google.com
   - DOMAIN,alkalicore-pa.clients6.google.com
   - DOMAIN,alkalimakersuite-pa.clients.google.com
   - DOMAIN,alkalimakersuite-pa.clients6.google.com
+  - DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+  - DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
   - DOMAIN,antigravity-pa.googleapis.com
   - DOMAIN,antigravity.googleapis.com
   - DOMAIN,antigravity.static.usercontent.goog
@@ -26,9 +30,12 @@ payload:
   - DOMAIN,copilotprodattachments.blob.core.windows.net
   - DOMAIN,cueme-api.quark.cn
   - DOMAIN,daily-cloudcode-pa.googleapis.com
+  - DOMAIN,geller-pa.googleapis.com
   - DOMAIN,geminiweb-pa.clients.google.com
   - DOMAIN,geminiweb-pa.clients6.google.com
+  - DOMAIN,generativelanguage.googleapis.com
   - DOMAIN,http-intake.logs.us5.datadoghq.com
+  - DOMAIN,labstailwind.pa.googleapis.com
   - DOMAIN,notebooklm-pa.googleapis.com
   - DOMAIN,notebooklm.googleapis.com
   - DOMAIN,o1158394.ingest.us.sentry.io
@@ -39,20 +46,21 @@ payload:
   - DOMAIN,openaicomproductionae4b.blob.core.windows.net
   - DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
   - DOMAIN,pplx-res.cloudinary.com
+  - DOMAIN,proactivebackend-pa.googleapis.com
   - DOMAIN,production-copilot-host-westus.webpubsub.azure.com
   - DOMAIN,production-openaicom-storage.azureedge.net
+  - DOMAIN,robinfrontend-pa.googleapis.com
   - DOMAIN,servd-anthropic-website.b-cdn.net
   - DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
   - DOMAIN-SUFFIX,agentclientprotocol.com
   - DOMAIN-SUFFIX,ai-indeed.com
+  - DOMAIN-SUFFIX,ai.dev
+  - DOMAIN-SUFFIX,ai.google.dev
   - DOMAIN-SUFFIX,ai.meta.com
   - DOMAIN-SUFFIX,ai.studio
-  - DOMAIN-SUFFIX,aicode.googleapis.com
-  - DOMAIN-SUFFIX,aida.googleapis.com
   - DOMAIN-SUFFIX,aidemos.meta.com
   - DOMAIN-SUFFIX,aiesa.ru
-  - DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
   - DOMAIN-SUFFIX,aispeech.com
   - DOMAIN-SUFFIX,aistudio.google.com
   - DOMAIN-SUFFIX,alice.yandex.net
@@ -191,13 +199,11 @@ payload:
   - DOMAIN-SUFFIX,flow.google.com
   - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,gateway.ai.cloudflare.com
-  - DOMAIN-SUFFIX,geller-pa.googleapis.com
   - DOMAIN-SUFFIX,gemini.google
   - DOMAIN-SUFFIX,gemini.google.com
   - DOMAIN-SUFFIX,gemini.gstatic.com
   - DOMAIN-SUFFIX,gemma.ai
   - DOMAIN-SUFFIX,generativeai.google
-  - DOMAIN-SUFFIX,generativelanguage.googleapis.com
   - DOMAIN-SUFFIX,gerwin.io
   - DOMAIN-SUFFIX,giga.chat
   - DOMAIN-SUFFIX,githubcopilot.com
@@ -236,7 +242,6 @@ payload:
   - DOMAIN-SUFFIX,kvantora.ai
   - DOMAIN-SUFFIX,labs.google
   - DOMAIN-SUFFIX,labs.google.com
-  - DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
   - DOMAIN-SUFFIX,langchain.com
   - DOMAIN-SUFFIX,liblib.art
   - DOMAIN-SUFFIX,liblib.cloud
@@ -322,7 +327,6 @@ payload:
   - DOMAIN-SUFFIX,poecdn.net
   - DOMAIN-SUFFIX,polza.ai
   - DOMAIN-SUFFIX,pplx.ai
-  - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
   - DOMAIN-SUFFIX,qianwen.aliyun.com
   - DOMAIN-SUFFIX,qianwen.com
   - DOMAIN-SUFFIX,qianwenai.com
@@ -330,7 +334,6 @@ payload:
   - DOMAIN-SUFFIX,qwen.ai
   - DOMAIN-SUFFIX,qwen.com
   - DOMAIN-SUFFIX,qwenlm.ai
-  - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
   - DOMAIN-SUFFIX,robotext.io
   - DOMAIN-SUFFIX,rugpt.io
   - DOMAIN-SUFFIX,rwkv.cn

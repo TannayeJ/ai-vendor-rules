@@ -1,16 +1,20 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: All AI Services
-# Upstream: v2fly/domain-list-community@2bf8665122405d576138a21d3c7d98858850b3ef
+# Upstream: v2fly/domain-list-community@2c22408bf551d648cad456c14499ca7a508e8952
 # Sources: category-ai-!cn, category-ai-cn, category-ai-ru
 # Policy: AI
-HOST,ai.google.dev,AI
 HOST,ai.zhaomi.cn,AI
 HOST,aicode.clients.google.com,AI
 HOST,aicode.clients6.google.com,AI
+HOST,aicode.googleapis.com,AI
+HOST,aida.googleapis.com,AI
+HOST,aisandbox-pa.googleapis.com,AI
 HOST,alkalicore-pa.clients.google.com,AI
 HOST,alkalicore-pa.clients6.google.com,AI
 HOST,alkalimakersuite-pa.clients.google.com,AI
 HOST,alkalimakersuite-pa.clients6.google.com,AI
+HOST,alkalimakersuiteapplets.pa.clients.google.com,AI
+HOST,alkalimakersuiteapplets.pa.clients6.google.com,AI
 HOST,antigravity-pa.googleapis.com,AI
 HOST,antigravity.googleapis.com,AI
 HOST,antigravity.static.usercontent.goog,AI
@@ -26,9 +30,12 @@ HOST,copilot-workspace.githubnext.com,AI
 HOST,copilotprodattachments.blob.core.windows.net,AI
 HOST,cueme-api.quark.cn,AI
 HOST,daily-cloudcode-pa.googleapis.com,AI
+HOST,geller-pa.googleapis.com,AI
 HOST,geminiweb-pa.clients.google.com,AI
 HOST,geminiweb-pa.clients6.google.com,AI
+HOST,generativelanguage.googleapis.com,AI
 HOST,http-intake.logs.us5.datadoghq.com,AI
+HOST,labstailwind.pa.googleapis.com,AI
 HOST,notebooklm-pa.googleapis.com,AI
 HOST,notebooklm.googleapis.com,AI
 HOST,o1158394.ingest.us.sentry.io,AI
@@ -39,20 +46,21 @@ HOST,openaicom.imgix.net,AI
 HOST,openaicomproductionae4b.blob.core.windows.net,AI
 HOST,ppl-ai-file-upload.s3.amazonaws.com,AI
 HOST,pplx-res.cloudinary.com,AI
+HOST,proactivebackend-pa.googleapis.com,AI
 HOST,production-copilot-host-westus.webpubsub.azure.com,AI
 HOST,production-openaicom-storage.azureedge.net,AI
+HOST,robinfrontend-pa.googleapis.com,AI
 HOST,servd-anthropic-website.b-cdn.net,AI
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,AI
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,AI
 HOST-SUFFIX,agentclientprotocol.com,AI
 HOST-SUFFIX,ai-indeed.com,AI
+HOST-SUFFIX,ai.dev,AI
+HOST-SUFFIX,ai.google.dev,AI
 HOST-SUFFIX,ai.meta.com,AI
 HOST-SUFFIX,ai.studio,AI
-HOST-SUFFIX,aicode.googleapis.com,AI
-HOST-SUFFIX,aida.googleapis.com,AI
 HOST-SUFFIX,aidemos.meta.com,AI
 HOST-SUFFIX,aiesa.ru,AI
-HOST-SUFFIX,aisandbox-pa.googleapis.com,AI
 HOST-SUFFIX,aispeech.com,AI
 HOST-SUFFIX,aistudio.google.com,AI
 HOST-SUFFIX,alice.yandex.net,AI
@@ -191,13 +199,11 @@ HOST-SUFFIX,flow.google,AI
 HOST-SUFFIX,flow.google.com,AI
 HOST-SUFFIX,g.ai,AI
 HOST-SUFFIX,gateway.ai.cloudflare.com,AI
-HOST-SUFFIX,geller-pa.googleapis.com,AI
 HOST-SUFFIX,gemini.google,AI
 HOST-SUFFIX,gemini.google.com,AI
 HOST-SUFFIX,gemini.gstatic.com,AI
 HOST-SUFFIX,gemma.ai,AI
 HOST-SUFFIX,generativeai.google,AI
-HOST-SUFFIX,generativelanguage.googleapis.com,AI
 HOST-SUFFIX,gerwin.io,AI
 HOST-SUFFIX,giga.chat,AI
 HOST-SUFFIX,githubcopilot.com,AI
@@ -236,7 +242,6 @@ HOST-SUFFIX,klingai.com,AI
 HOST-SUFFIX,kvantora.ai,AI
 HOST-SUFFIX,labs.google,AI
 HOST-SUFFIX,labs.google.com,AI
-HOST-SUFFIX,labstailwind.pa.googleapis.com,AI
 HOST-SUFFIX,langchain.com,AI
 HOST-SUFFIX,liblib.art,AI
 HOST-SUFFIX,liblib.cloud,AI
@@ -322,7 +327,6 @@ HOST-SUFFIX,poe.com,AI
 HOST-SUFFIX,poecdn.net,AI
 HOST-SUFFIX,polza.ai,AI
 HOST-SUFFIX,pplx.ai,AI
-HOST-SUFFIX,proactivebackend-pa.googleapis.com,AI
 HOST-SUFFIX,qianwen.aliyun.com,AI
 HOST-SUFFIX,qianwen.com,AI
 HOST-SUFFIX,qianwenai.com,AI
@@ -330,7 +334,6 @@ HOST-SUFFIX,qoder.com,AI
 HOST-SUFFIX,qwen.ai,AI
 HOST-SUFFIX,qwen.com,AI
 HOST-SUFFIX,qwenlm.ai,AI
-HOST-SUFFIX,robinfrontend-pa.googleapis.com,AI
 HOST-SUFFIX,robotext.io,AI
 HOST-SUFFIX,rugpt.io,AI
 HOST-SUFFIX,rwkv.cn,AI
