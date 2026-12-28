@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: All Non-CN AI Services
-# Upstream: v2fly/domain-list-community@2c22408bf551d648cad456c14499ca7a508e8952
+# Upstream: v2fly/domain-list-community@a7c1bf078fcf19d9853a74b913b1be8acbf2b9e6
 # Sources: category-ai-!cn
 # Policy: AI
 HOST,aicode.clients.google.com,AI
@@ -49,6 +49,7 @@ HOST,production-copilot-host-westus.webpubsub.azure.com,AI
 HOST,production-openaicom-storage.azureedge.net,AI
 HOST,robinfrontend-pa.googleapis.com,AI
 HOST,servd-anthropic-website.b-cdn.net,AI
+HOST,stitch.googleapis.com,AI
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,AI
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,AI
 HOST-SUFFIX,agentclientprotocol.com,AI
@@ -228,6 +229,7 @@ HOST-SUFFIX,searchgpt.com,AI
 HOST-SUFFIX,sider.ai,AI
 HOST-SUFFIX,sora.com,AI
 HOST-SUFFIX,spicywriter.com,AI
+HOST-SUFFIX,stitch.google.com,AI
 HOST-SUFFIX,stitch.withgoogle.com,AI
 HOST-SUFFIX,suno.ai,AI
 HOST-SUFFIX,suno.com,AI

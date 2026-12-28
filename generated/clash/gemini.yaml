@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: Google Gemini / DeepMind / NotebookLM
-# Upstream: v2fly/domain-list-community@2c22408bf551d648cad456c14499ca7a508e8952
+# Upstream: v2fly/domain-list-community@a7c1bf078fcf19d9853a74b913b1be8acbf2b9e6
 # Sources: google-deepmind
 payload:
   - DOMAIN,aicode.clients.google.com
@@ -32,6 +32,7 @@ payload:
   - DOMAIN,notebooklm.googleapis.com
   - DOMAIN,proactivebackend-pa.googleapis.com
   - DOMAIN,robinfrontend-pa.googleapis.com
+  - DOMAIN,stitch.googleapis.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
   - DOMAIN-SUFFIX,ai.dev
@@ -63,4 +64,5 @@ payload:
   - DOMAIN-SUFFIX,notebooklm.google.com
   - DOMAIN-SUFFIX,opal.google
   - DOMAIN-SUFFIX,opal.google.com
+  - DOMAIN-SUFFIX,stitch.google.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
