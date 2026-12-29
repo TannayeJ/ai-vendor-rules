@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: All CN AI Services
-# Upstream: v2fly/domain-list-community@a7c1bf078fcf19d9853a74b913b1be8acbf2b9e6
+# Upstream: v2fly/domain-list-community@4cd51a28285acfbbc095d6e1d92dd625b9e365f0
 # Sources: category-ai-cn
 # Policy: AI-CN
 HOST,ai.zhaomi.cn,AI-CN
@@ -18,6 +18,7 @@ HOST-SUFFIX,bigmodel.cn,AI-CN
 HOST-SUFFIX,building.fun,AI-CN
 HOST-SUFFIX,butterfly-static.cn,AI-CN
 HOST-SUFFIX,butterflyai.cn,AI-CN
+HOST-SUFFIX,chat.baidu.com,AI-CN
 HOST-SUFFIX,chatglm.cn,AI-CN
 HOST-SUFFIX,chatterfly.cn,AI-CN
 HOST-SUFFIX,chatterfly.tencent.com,AI-CN
@@ -46,6 +47,7 @@ HOST-SUFFIX,deepseeksvc.com,AI-CN
 HOST-SUFFIX,diandianlife.top,AI-CN
 HOST-SUFFIX,doubao-dev.com,AI-CN
 HOST-SUFFIX,doubao.com,AI-CN
+HOST-SUFFIX,doubao.link,AI-CN
 HOST-SUFFIX,doubaoapps.com,AI-CN
 HOST-SUFFIX,doubaocdn.com,AI-CN
 HOST-SUFFIX,doudou.com,AI-CN
@@ -88,7 +90,9 @@ HOST-SUFFIX,miaoda.cn,AI-CN
 HOST-SUFFIX,miaoyanai.com,AI-CN
 HOST-SUFFIX,mimo.mi.com,AI-CN
 HOST-SUFFIX,mimo.xiaomi.com,AI-CN
+HOST-SUFFIX,minimax.cn,AI-CN
 HOST-SUFFIX,minimaxi.com,AI-CN
+HOST-SUFFIX,modelscope.cn,AI-CN
 HOST-SUFFIX,moonshot.cn,AI-CN
 HOST-SUFFIX,myparallelstory.com,AI-CN
 HOST-SUFFIX,n.cn,AI-CN
@@ -102,6 +106,7 @@ HOST-SUFFIX,pixeldance.com,AI-CN
 HOST-SUFFIX,qianwen.aliyun.com,AI-CN
 HOST-SUFFIX,qianwen.com,AI-CN
 HOST-SUFFIX,qianwenai.com,AI-CN
+HOST-SUFFIX,qianwenaiapi.com,AI-CN
 HOST-SUFFIX,rwkv.cn,AI-CN
 HOST-SUFFIX,rwkv.com,AI-CN
 HOST-SUFFIX,safeskill.cn,AI-CN
@@ -112,6 +117,7 @@ HOST-SUFFIX,sensefoundry.cn,AI-CN
 HOST-SUFFIX,sensenova.cn,AI-CN
 HOST-SUFFIX,sensetime.com,AI-CN
 HOST-SUFFIX,shunjing.xin,AI-CN
+HOST-SUFFIX,siliconflow.cn,AI-CN
 HOST-SUFFIX,skillhub.cn,AI-CN
 HOST-SUFFIX,sleeplesshorizon.cn,AI-CN
 HOST-SUFFIX,stepfun.com,AI-CN
@@ -134,6 +140,7 @@ HOST-SUFFIX,xiaomimimo.com,AI-CN
 HOST-SUFFIX,xiezuocat.com,AI-CN
 HOST-SUFFIX,xinghuo.xfyun.cn,AI-CN
 HOST-SUFFIX,xingyeai.com,AI-CN
+HOST-SUFFIX,yiyan.baidu.com,AI-CN
 HOST-SUFFIX,yoma.cn,AI-CN
 HOST-SUFFIX,yuanbao.tencent.com,AI-CN
 HOST-SUFFIX,yuanqi.tencent.com,AI-CN

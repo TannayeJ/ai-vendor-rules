@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: LM Studio
-# Upstream: v2fly/domain-list-community@a7c1bf078fcf19d9853a74b913b1be8acbf2b9e6
+# Upstream: v2fly/domain-list-community@4cd51a28285acfbbc095d6e1d92dd625b9e365f0
 # Sources: catalog inline domains
 # Policy: LM Studio
 HOST-SUFFIX,lmstudio.ai,LM Studio

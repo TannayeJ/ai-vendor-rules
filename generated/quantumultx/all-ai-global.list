@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: All Non-CN AI Services
-# Upstream: v2fly/domain-list-community@a7c1bf078fcf19d9853a74b913b1be8acbf2b9e6
+# Upstream: v2fly/domain-list-community@4cd51a28285acfbbc095d6e1d92dd625b9e365f0
 # Sources: category-ai-!cn
 # Policy: AI
 HOST,aicode.clients.google.com,AI
@@ -147,6 +147,7 @@ HOST-SUFFIX,gemini.gstatic.com,AI
 HOST-SUFFIX,gemma.ai,AI
 HOST-SUFFIX,generativeai.google,AI
 HOST-SUFFIX,githubcopilot.com,AI
+HOST-SUFFIX,google.ai,AI
 HOST-SUFFIX,grazie.ai,AI
 HOST-SUFFIX,grazie.aws.intellij.net,AI
 HOST-SUFFIX,grok.com,AI

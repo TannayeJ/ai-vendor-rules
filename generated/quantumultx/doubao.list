@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: ByteDance Doubao / Coze
-# Upstream: v2fly/domain-list-community@a7c1bf078fcf19d9853a74b913b1be8acbf2b9e6
+# Upstream: v2fly/domain-list-community@4cd51a28285acfbbc095d6e1d92dd625b9e365f0
 # Sources: doubao
 # Policy: Doubao
 HOST-SUFFIX,api-building.fun,Doubao
@@ -25,6 +25,7 @@ HOST-SUFFIX,cozetest3.cn,Doubao
 HOST-SUFFIX,dbbuilding.fun,Doubao
 HOST-SUFFIX,doubao-dev.com,Doubao
 HOST-SUFFIX,doubao.com,Doubao
+HOST-SUFFIX,doubao.link,Doubao
 HOST-SUFFIX,doubaoapps.com,Doubao
 HOST-SUFFIX,doubaocdn.com,Doubao
 HOST-SUFFIX,hi-butterfly.cn,Doubao
