@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: All AI Services
-# Upstream: v2fly/domain-list-community@4cd51a28285acfbbc095d6e1d92dd625b9e365f0
+# Upstream: v2fly/domain-list-community@365e53a8a2b1785bcd0f283f313d48f47a323276
 # Sources: category-ai-!cn, category-ai-cn, category-ai-ru
 # Policy: AI
 HOST,ai.zhaomi.cn,AI
