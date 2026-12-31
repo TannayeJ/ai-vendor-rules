@@ -1,6 +1,6 @@
 # AUTO-GENERATED. DO NOT EDIT.
 # Name: All Non-CN AI Services
-# Upstream: v2fly/domain-list-community@365e53a8a2b1785bcd0f283f313d48f47a323276
+# Upstream: v2fly/domain-list-community@a54b319844636541ebe75d7b0d35cf390cd631a6
 # Sources: category-ai-!cn
 payload:
   - DOMAIN,aicode.clients.google.com
@@ -249,6 +249,7 @@ payload:
   - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,windsurf.build
   - DOMAIN-SUFFIX,windsurf.com
+  - DOMAIN-SUFFIX,workbuddy.ai
   - DOMAIN-SUFFIX,x.ai
   - DOMAIN-SUFFIX,youmind.ai
   - DOMAIN-SUFFIX,youmind.com
